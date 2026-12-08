@@ -1,0 +1,13 @@
+{
+  "sumo_version": "Eclipse SUMO sumo 1.28.0",
+  "python_version": "3.14.2",
+  "upstream_commit": "5618dfbed7508d99b10a50c836fdaef4e31450e4",
+  "network_edges": 687,
+  "legal_turns": 861,
+  "osm_sha256": "8f9e9474fd793c1c42e0b4693794d58e0c8415b05c454cb9ad235585b8b869e6",
+  "network_sha256": "aeb0d04e0d7df78675eaa12a0c2bb63afe9499eccc2c0a69d579be18ade28d94",
+  "config_sha256": "0097b3f3dd759ef60b28481262795e21194a52cb7bea4ddd1120feb93440e17e",
+  "traffic_source": "synthetic speed limits plus generated background vehicles",
+  "selected_epsilon": 0.5,
+  "test_sumo_runs": 144
+}
